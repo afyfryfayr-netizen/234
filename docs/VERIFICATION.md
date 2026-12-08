@@ -75,9 +75,11 @@ A requirement can have several statuses. "PASS (source)" never implies runtime v
 | Jar entries | 152 total; 131 `sleepy/autobuilder/**` classes |
 
 The same bytes are produced at
-`SleepyAutoBuilder/build/libs/7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar` and copied to
-`D:\downloads\auto builder\dist\7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar` as the final
-artifact. Both copies have SHA-256 `81C120...66096A`.
+`SleepyAutoBuilder/build/libs/7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar` and delivered in the
+repository at `dist/7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar`, with
+`dist/SHA256SUMS.txt`. The local distribution copy at
+`D:\downloads\auto builder\dist\7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar` has the same
+bytes. All copies have SHA-256 `81C120...66096A`.
 
 The acceptance world is a development world with cheats enabled. That is why the recorded repair
 phase could use manual teleports; the addon itself never teleports. The final world was saved and

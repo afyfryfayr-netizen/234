@@ -116,8 +116,9 @@ start without Litematica and a loaded schematic world. Travel and restocking req
 6. Launch the game and open Meteor's module list. The module appears under
    **7 Loves Ella Langley Auto Builder → 7 Loves Ella Langley Auto Builder**.
 
-The final jar is in [`dist/`](../dist/). See [docs/VERIFICATION.md](docs/VERIFICATION.md) for its
-exact size and SHA-256.
+The standalone jar is in [`dist/7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar`](dist/7-loves-ella-langley-auto-builder-1.0.2+1.21.1.jar),
+with its checksum in [`dist/SHA256SUMS.txt`](dist/SHA256SUMS.txt). See
+[docs/VERIFICATION.md](docs/VERIFICATION.md) for its exact size and SHA-256.
 
 ## Quick start
 
