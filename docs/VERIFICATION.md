@@ -10,7 +10,8 @@ suites** pass (0 failures, 0 errors, 0 skipped), and the **1.0.2** jar was built
 development client, with Litematica, MaLiLib, and official **Baritone 1.11.3**, completed the full
 Medieval House:
 
-- **6,209 positions completed, 47 ignored, 0 pending, 0 failed** in `progress.json`;
+- **6,209 completion entries, 47 ignored, 0 pending, 0 failed** in `progress.json` (6,171 are the
+  final required correct cells; 38 are removed support/extra cells now air);
 - the engine's final verification passed twice (00:38:13 and 00:41:46):
   `checked 32900 positions, correct=6171, missing=0, wrong-type=0, wrong-state=0, ignored=47,
   protected=0, unavailable=0, unresolved=0` → **`Build verified complete against the real world.`**;
@@ -560,6 +561,8 @@ unavailable     : 0
 checked         : 6189 / 6189
 protected       : 0 configured (engine scan)
 progress sets   : pending=0 completed=6209 ignored=47 failed=0
+                  (completed = 6,171 required correct + 38 cleared extra cells now air;
+                  ignored = 47)
 tile entities   : 158 expected (NBT contents are not compared)
 ```
 
@@ -578,6 +581,12 @@ Both verifiers accept the same world; they classify the accepted context convers
 The final scan's `wrong-type=18` is the covered-grass group. It is not outstanding work: the
 correction planner leaves it alone (`pending=0`), and both final verifiers accept it. The arithmetic
 closes exactly: 6,132 + 57 + 29 = 6,218.
+
+`progress.json` also retains **38 historical completion entries for cells that are extra (air in the
+schematic) and were subsequently cleared**. The air-cell scan path does not delete completion
+history, so the counter reads 6,209 rather than 6,171. They are not part of the 6,218 required
+non-air cells, and the final world has `extra=0`. The authoritative current comparison is the
+scan/verifier result above: **6,171 strict-correct + 47 ignored = 6,218**.
 
 ### Restock evidence
 

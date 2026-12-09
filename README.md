@@ -14,7 +14,9 @@ screens, disconnects, deaths, and client restarts.
 > inspected. The development client, with Litematica, MaLiLib, and official **Baritone 1.11.3**,
 > completed the full **Medieval House With Full Interior** acceptance build:
 >
-> - **6,209 positions completed, 47 ignored, 0 pending, 0 failed** in `progress.json`;
+> - **6,209 completion entries, 47 ignored, 0 pending, 0 failed** in `progress.json` (6,171 of the
+>   completions are the current required correct cells; 38 are cleared extra cells that are now air,
+>   as explained in the verification report);
 > - the engine's final verification passed twice (00:38:13 and 00:41:46):
 >   `checked 32900, correct=6171, missing=0, wrong-type=0, wrong-state=0, ignored=47,
 >   protected=0, unavailable=0, unresolved=0` → `Build verified complete against the real world.`;

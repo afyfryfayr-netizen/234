@@ -16,7 +16,7 @@
 | `clean test build` | **SUCCESSFUL** |
 | Jar inspection | Passed (identity, entry point, mixins, resources, no bundled optional mods) |
 | Development client launch | Passed; see [VERIFICATION.md](VERIFICATION.md) for the observed runtime evidence |
-| Full-build acceptance | **Medieval House: 6,209 completed, 47 ignored, 0 pending, 0 failed** |
+| Full-build acceptance | **Medieval House: 6,209 completion entries, 47 ignored, 0 pending, 0 failed** (6,171 currently required correct; 38 cleared extras now air) |
 | Engine final verification | **`correct=6171, missing=0, wrong-type=0, wrong-state=0, ignored=47`** (twice) |
 | Independent Anvil verifier | **6,132 strict + 57 context-derived = 6,189; 0 wrong state/type, 0 missing, 0 extra** |
 | Current-build scans | Full 32,900; single layer Y=-58 1,175; Y=-31 all-air rejection |
@@ -69,7 +69,8 @@ acceptance build:
 - Y=-31 all-air layer: 1,175/1,175 read, all air; the engine refused with an explicit mismatch error.
 - Accepted 6x6x2 stone benchmark: NORMAL 70/70 in 20 s; FAST 70/70 in 18 s. Four server-side `/fill`
   checks over the exact 70 stone positions each returned "No blocks were filled".
-- Full Medieval House build: **6,209 completed, 47 ignored, 0 pending, 0 failed**. The engine's final
+- Full Medieval House build: **6,209 completion entries, 47 ignored, 0 pending, 0 failed** (6,171
+  currently required correct; 38 cleared extras now air). The engine's final
   verification passed twice with `correct=6171, missing=0, wrong-type=0, wrong-state=0, ignored=47,
   protected=0, unavailable=0, unresolved=0`, reporting
   `Build verified complete against the real world.` An independent Anvil verifier reading the saved
